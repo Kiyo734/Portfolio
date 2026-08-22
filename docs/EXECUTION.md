@@ -20,3 +20,9 @@ What was built: Scaffolded a React + Vite project in `frontend` and a Node + Exp
 Why it was built this way (1-2 sentences): To set up the foundational environments defined in the tech constraints before writing feature code.
 Files added/changed: `frontend/*`, `backend/*`, `docs/PROGRESS.md`, `docs/EXECUTION.md`
 Anything the user needs to do manually: None right now.
+
+## [Step 3] — Hero scene — 2026-08-22
+What was built: Implemented the Hero scene using React Three Fiber. Added an abstract wireframe icosahedron that softly responds to mouse movement without aggressive autoplay animations. Created the global theme CSS and set up the hero overlay text.
+Why it was built this way (1-2 sentences): To deliver on the subtle, atmospheric 3D requirement defined in DESIGN_SYSTEM.md while keeping the React components clean and focused.
+Files added/changed: `frontend/src/components/HeroScene.jsx`, `frontend/src/styles/theme.css`, `frontend/src/App.jsx`, `frontend/src/App.css`, `frontend/src/index.css`
+Anything the user needs to do manually: None right now.

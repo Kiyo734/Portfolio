@@ -1,0 +1,29 @@
+:root {
+  --bg-color: #0b0b0d;
+  --accent-dark: #8b0000;
+  --accent-light: #c81e1e;
+  --text-primary: #e8e6e3;
+  --text-secondary: #8a8a8a;
+  --font-heading: 'Space Grotesk', 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-color);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  margin: 0;
+}
+
+/* Ensure the app takes full height and acts as container */
+#root {
+  width: 100vw;
+  height: 100vh;
+}
