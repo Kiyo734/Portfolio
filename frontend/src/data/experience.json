@@ -1,0 +1,26 @@
+[
+  {
+    "company": "Capgemini",
+    "role": "Data Analyst Intern",
+    "startDate": "Apr 2026",
+    "endDate": "Jun 2026",
+    "bullets": [
+      "Used Oracle SQL for data extraction, validation, and reporting on structured business datasets",
+      "Wrote complex SQL queries with joins, subqueries, and aggregations to support business reporting",
+      "Built Tableau dashboards with cross-functional teams to deliver actionable insights"
+    ],
+    "tech": ["Oracle SQL", "Tableau", "SQL"]
+  },
+  {
+    "company": "The Moronss",
+    "role": "Data Intern",
+    "startDate": "Jun 2025",
+    "endDate": "Aug 2025",
+    "bullets": [
+      "Processed and managed 30GB+ of structured and semi-structured data across multiple business functions",
+      "Analyzed datasets to generate insights, contributing to a 15% improvement in data-driven decision making",
+      "Improved data quality and accessibility by 20% through process optimization initiatives"
+    ],
+    "tech": ["Python", "SQL", "Data Validation"]
+  }
+]

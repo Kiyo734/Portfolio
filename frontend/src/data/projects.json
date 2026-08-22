@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Hospital Management Business Intelligence Dashboard Suite",
+    "image": "assets/images/hospital-bi-dashboard.png",
+    "bullets": [
+      "Designed an end-to-end Tableau BI solution analyzing 10,750+ healthcare records",
+      "Built 5 interactive dashboards with 25+ visualizations and KPI scorecards",
+      "Developed key metrics including Bed Occupancy Rate, Readmission Rate, and Revenue Growth"
+    ],
+    "tools": ["Tableau", "SQL", "Excel"]
+  },
+  {
+    "title": "WhatsApp Automation System",
+    "image": "assets/images/whatsapp-automation.png",
+    "bullets": [
+      "Built a Python-Selenium system for scheduled bulk messaging and auto-reply on WhatsApp Web",
+      "Reduced manual intervention by 90% with a 95% task success rate",
+      "Designed exception handling for network and browser failures"
+    ],
+    "tools": ["Python", "Selenium", "ChromeDriver"]
+  }
+]

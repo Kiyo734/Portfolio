@@ -26,3 +26,9 @@ What was built: Implemented the Hero scene using React Three Fiber. Added an abs
 Why it was built this way (1-2 sentences): To deliver on the subtle, atmospheric 3D requirement defined in DESIGN_SYSTEM.md while keeping the React components clean and focused.
 Files added/changed: `frontend/src/components/HeroScene.jsx`, `frontend/src/styles/theme.css`, `frontend/src/App.jsx`, `frontend/src/App.css`, `frontend/src/index.css`
 Anything the user needs to do manually: None right now.
+
+## [Step 4] — About, Skills, Work Experience, Projects, Contact sections — 2026-08-22
+What was built: Implemented About, Skills, WorkExperience, Projects, and Contact components. Added `experience.json` and `projects.json` as the single sources of truth for content. Created clean, dark-themed responsive styles mapping to DESIGN_SYSTEM.md.
+Why it was built this way (1-2 sentences): To ensure content separates from code, as required by the constraints, while maintaining the atmospheric, dark-themed aesthetic.
+Files added/changed: `frontend/src/data/experience.json`, `frontend/src/data/projects.json`, `frontend/src/components/*.jsx`, `frontend/src/App.jsx`, `frontend/src/styles/theme.css`
+Anything the user needs to do manually: None right now.

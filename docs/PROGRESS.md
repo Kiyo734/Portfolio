@@ -9,7 +9,7 @@ the last "in progress" or unstarted step, and resume from exactly there
 - [x] Step 1 — Orientation
 - [x] Step 2 — Scaffold
 - [x] Step 3 — Hero scene
-- [ ] Step 4 — About, Skills, Work Experience, Projects, Contact sections
+- [x] Step 4 — About, Skills, Work Experience, Projects, Contact sections
 - [ ] Step 5 — Backend + DB schema
 - [ ] Step 6 — Contact form wiring
 - [ ] Step 7 — Cursor + jingle
