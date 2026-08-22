@@ -7,7 +7,7 @@ the last "in progress" or unstarted step, and resume from exactly there
 — not from Step 1.)
 
 - [x] Step 1 — Orientation
-- [ ] Step 2 — Scaffold
+- [x] Step 2 — Scaffold
 - [ ] Step 3 — Hero scene
 - [ ] Step 4 — About, Skills, Work Experience, Projects, Contact sections
 - [ ] Step 5 — Backend + DB schema
