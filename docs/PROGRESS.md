@@ -1,0 +1,17 @@
+# Progress Tracker
+
+(Antigravity: update this file at the START of a step, marking it
+"in progress," and again at the END, marking it "done." If a step is
+interrupted, the next agent session should read this file first, find
+the last "in progress" or unstarted step, and resume from exactly there
+— not from Step 1.)
+
+- [ ] Step 1 — Orientation
+- [ ] Step 2 — Scaffold
+- [ ] Step 3 — Hero scene
+- [ ] Step 4 — About, Skills, Work Experience, Projects, Contact sections
+- [ ] Step 5 — Backend + DB schema
+- [ ] Step 6 — Contact form wiring
+- [ ] Step 7 — Cursor + jingle
+- [ ] Step 8 — Deploy prep
+- [ ] Step 9 — Optimization pass
