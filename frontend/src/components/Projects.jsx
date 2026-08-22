@@ -1,5 +1,64 @@
-import React from 'react';
+import React, { useState } from 'react';
 import projects from '../data/projects.json';
+
+function ProjectCard({ project }) {
+  const [currentIdx, setCurrentIdx] = useState(0);
+  const images = project.images || [];
+  const hasMultiple = images.length > 1;
+
+  const nextImg = () => {
+    setCurrentIdx((prev) => (prev + 1) % images.length);
+  };
+
+  const prevImg = () => {
+    setCurrentIdx((prev) => (prev === 0 ? images.length - 1 : prev - 1));
+  };
+
+  return (
+    <div className="project-card">
+      <div className="project-carousel">
+        <div className="carousel-images">
+          {images.map((img, idx) => (
+            <img 
+              key={idx} 
+              src={img} 
+              alt={`${project.title} - ${idx + 1}`} 
+              className={idx === currentIdx ? 'active' : ''}
+            />
+          ))}
+        </div>
+        {hasMultiple && (
+          <>
+            <button className="carousel-btn prev" onClick={prevImg} aria-label="Previous image">‹</button>
+            <button className="carousel-btn next" onClick={nextImg} aria-label="Next image">›</button>
+            <div className="carousel-indicators">
+              {images.map((_, idx) => (
+                <span 
+                  key={idx} 
+                  className={`dot ${idx === currentIdx ? 'active' : ''}`}
+                  onClick={() => setCurrentIdx(idx)}
+                ></span>
+              ))}
+            </div>
+          </>
+        )}
+      </div>
+      <div className="project-content">
+        <h3>{project.title}</h3>
+        <ul className="bullets">
+          {project.bullets.map((bullet, idx) => (
+            <li key={idx}>{bullet}</li>
+          ))}
+        </ul>
+        <div className="tech-stack">
+          {project.tools.map((tool, idx) => (
+            <span key={idx} className="tech-badge">{tool}</span>
+          ))}
+        </div>
+      </div>
+    </div>
+  );
+}
 
 export default function Projects() {
   return (
@@ -8,24 +67,7 @@ export default function Projects() {
         <h2>Projects</h2>
         <div className="projects-grid">
           {projects.map((project, index) => (
-            <div key={index} className="project-card">
-              <div className="project-image-placeholder">
-                <span className="image-path">{project.image}</span>
-              </div>
-              <div className="project-content">
-                <h3>{project.title}</h3>
-                <ul className="bullets">
-                  {project.bullets.map((bullet, idx) => (
-                    <li key={idx}>{bullet}</li>
-                  ))}
-                </ul>
-                <div className="tech-stack">
-                  {project.tools.map((tool, idx) => (
-                    <span key={idx} className="tech-badge">{tool}</span>
-                  ))}
-                </div>
-              </div>
-            </div>
+            <ProjectCard key={index} project={project} />
           ))}
         </div>
       </div>

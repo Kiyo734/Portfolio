@@ -32,3 +32,9 @@ What was built: Implemented About, Skills, WorkExperience, Projects, and Contact
 Why it was built this way (1-2 sentences): To ensure content separates from code, as required by the constraints, while maintaining the atmospheric, dark-themed aesthetic.
 Files added/changed: `frontend/src/data/experience.json`, `frontend/src/data/projects.json`, `frontend/src/components/*.jsx`, `frontend/src/App.jsx`, `frontend/src/styles/theme.css`
 Anything the user needs to do manually: None right now.
+
+## [Step 4b] — Project image carousel — 2026-08-22
+What was built: Updated `projects.json` to support multiple images per project. Replaced the static image placeholder in `Projects.jsx` with a simple, functional carousel (prev/next arrows and dot indicators). Ensured single-image projects render without broken controls.
+Why it was built this way (1-2 sentences): To support multi-image projects without relying on bloated third-party carousel libraries, adhering to the minimal, bounce-free styling constraints.
+Files added/changed: `frontend/src/data/projects.json`, `frontend/src/components/Projects.jsx`, `frontend/src/styles/theme.css`
+Anything the user needs to do manually: None right now.
