@@ -6,7 +6,7 @@ interrupted, the next agent session should read this file first, find
 the last "in progress" or unstarted step, and resume from exactly there
 — not from Step 1.)
 
-- [ ] Step 1 — Orientation
+- [x] Step 1 — Orientation
 - [ ] Step 2 — Scaffold
 - [ ] Step 3 — Hero scene
 - [ ] Step 4 — About, Skills, Work Experience, Projects, Contact sections
