@@ -44,3 +44,9 @@ What was built: Designed the PostgreSQL `messages` table schema in `database/sch
 Why it was built this way (1-2 sentences): To follow the tech constraints ensuring secrets remain out of source control and the database schema is explicitly documented before running code.
 Files added/changed: `database/schema.sql`, `backend/index.js`, `backend/.env`, `backend/.env.example`, `backend/.gitignore`, `.env.example`
 Anything the user needs to do manually: Provide actual `SUPABASE_URL` and `SUPABASE_ANON_KEY` in `backend/.env` (and optionally create the table in Supabase by running the SQL).
+
+## [Step 6] — Contact form wiring — 2026-08-23
+What was built: Wired the frontend `Contact.jsx` form to securely submit data to the backend API (`POST /api/contact`). Implemented UI states (loading, success, error) to provide user feedback. Configured a `VITE_API_URL` environment variable for flexible deployment.
+Why it was built this way (1-2 sentences): To connect the frontend directly to the backend logic without hardcoding localhost, ensuring a smooth transition to production in Step 8.
+Files added/changed: `frontend/src/components/Contact.jsx`, `frontend/.env`, `frontend/.env.example`, `frontend/.gitignore`
+Anything the user needs to do manually: When deploying to Vercel, ensure `VITE_API_URL` is set to the live backend URL.

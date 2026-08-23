@@ -12,7 +12,7 @@ the last "in progress" or unstarted step, and resume from exactly there
 - [x] Step 4 — About, Skills, Work Experience, Projects, Contact sections
 - [x] Step 4b — Project image carousel — done
 - [x] Step 5 — Backend + DB schema
-- [ ] Step 6 — Contact form wiring
+- [x] Step 6 — Contact form wiring
 - [ ] Step 7 — Cursor + jingle
 - [ ] Step 8 — Deploy prep
 - [ ] Step 9 — Optimization pass
