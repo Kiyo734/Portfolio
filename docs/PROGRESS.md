@@ -11,7 +11,7 @@ the last "in progress" or unstarted step, and resume from exactly there
 - [x] Step 3 — Hero scene
 - [x] Step 4 — About, Skills, Work Experience, Projects, Contact sections
 - [x] Step 4b — Project image carousel — done
-- [ ] Step 5 — Backend + DB schema
+- [x] Step 5 — Backend + DB schema
 - [ ] Step 6 — Contact form wiring
 - [ ] Step 7 — Cursor + jingle
 - [ ] Step 8 — Deploy prep

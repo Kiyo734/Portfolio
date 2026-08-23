@@ -38,3 +38,9 @@ What was built: Updated `projects.json` to support multiple images per project. 
 Why it was built this way (1-2 sentences): To support multi-image projects without relying on bloated third-party carousel libraries, adhering to the minimal, bounce-free styling constraints.
 Files added/changed: `frontend/src/data/projects.json`, `frontend/src/components/Projects.jsx`, `frontend/src/styles/theme.css`
 Anything the user needs to do manually: None right now.
+
+## [Step 5] — Backend + DB schema — 2026-08-22
+What was built: Designed the PostgreSQL `messages` table schema in `database/schema.sql`. Implemented the Node + Express backend with a `POST /api/contact` route that validates input and uses `@supabase/supabase-js` to insert the data. Configured `.env` and `.env.example` securely.
+Why it was built this way (1-2 sentences): To follow the tech constraints ensuring secrets remain out of source control and the database schema is explicitly documented before running code.
+Files added/changed: `database/schema.sql`, `backend/index.js`, `backend/.env`, `backend/.env.example`, `backend/.gitignore`, `.env.example`
+Anything the user needs to do manually: Provide actual `SUPABASE_URL` and `SUPABASE_ANON_KEY` in `backend/.env` (and optionally create the table in Supabase by running the SQL).
