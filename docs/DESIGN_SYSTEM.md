@@ -11,11 +11,15 @@
 - Body: Inter or system-ui, regular weight
 - No brush/ink/"anime" fonts — keep this typographically professional
 
-## Motion
-- Slow parallax on scroll (background moves ~30% of scroll speed)
-- Particle field: sparse, drifting slowly (like ash/embers), never a spinning
-  animated eye or obvious character silhouette
-- Hover states: soft glow, no bounce/cartoon easing
+## Motion & Background
+- The website uses a single persistent interactive 3D starfield across all major sections (Hero, About, Projects, Skills, Contact, Footer).
+- The starfield uses circular star particles with a subtle twinkling effect in a predominantly near-black environment.
+- It includes depth layering (far, mid, near stars) and a small percentage of brighter twinkling stars, including rare crimson highlights.
+- Extremely subtle, organic red and purple nebula haze adds atmospheric depth without cluttering the screen.
+- It slowly and continuously revolves on its own for a deep space feel.
+- Mouse movement adds a responsive but restrained parallax and depth shift on top of the autonomous rotation.
+- For performance, it uses a single WebGL canvas, BufferGeometry, and custom ShaderMaterial, with a reduced particle count on smaller screens.
+- If `prefers-reduced-motion: reduce` is active, the autonomous rotation is significantly slowed, twinkling is reduced, and mouse parallax is disabled.
 
 ## Cursor
 - Custom cursor is a DOM element (not native CSS cursor), rotates with mouse

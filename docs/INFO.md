@@ -1,9 +1,9 @@
 # Quick Edits (No Coding Needed)
 
 ## Change the background jingle
-Replace the file at: assets\audio\jingle-intro.mp3
+Replace the file at: frontend\public\audio\jingle-intro.mp3
 (keep the same filename, or update the path in
-frontend\src\components\AudioToggle.jsx if you rename it)
+frontend\src\components\AudioController.jsx if you rename it)
 
 ## Change project screenshots
 Add images to: assets\images\

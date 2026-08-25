@@ -2,12 +2,24 @@ import React from 'react';
 
 export default function Skills() {
   const skills = [
-    "SQL",
+    "Java",
     "Python",
-    "Power BI / Tableau",
+    "SQL",
+    "JavaScript",
+    "Spring Boot",
+    "REST APIs",
+    "Spring Security",
+    "JWT",
     "React",
-    "Node.js",
-    "Docker"
+    "MySQL",
+    "Oracle SQL",
+    "Git",
+    "Docker",
+    "Selenium",
+    "Power BI",
+    "Tableau",
+    "Pandas",
+    "NumPy"
   ];
 
   return (

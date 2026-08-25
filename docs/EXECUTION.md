@@ -50,3 +50,9 @@ What was built: Wired the frontend `Contact.jsx` form to securely submit data to
 Why it was built this way (1-2 sentences): To connect the frontend directly to the backend logic without hardcoding localhost, ensuring a smooth transition to production in Step 8.
 Files added/changed: `frontend/src/components/Contact.jsx`, `frontend/.env`, `frontend/.env.example`, `frontend/.gitignore`
 Anything the user needs to do manually: When deploying to Vercel, ensure `VITE_API_URL` is set to the live backend URL.
+## [Step 7] - Cursor + Jingle - 2026-08-25
+What was built: Implemented \CustomCursor.jsx\ displaying an SVG 3-point ring that follows the mouse, rotates based on velocity, and creates a soft crimson glow on click. It gracefully disables itself on touch devices. Implemented \AudioController.jsx\ (Play/Mute) that manually triggers a non-looping intro jingle located at \rontend/public/audio/jingle-intro.mp3\.
+Why it was built this way (1-2 sentences): To satisfy the premium visual polish constraints with a velocity-sensitive SVG cursor, and providing an accessible, manually-triggered jingle without bypassing browser autoplay policies.
+Files added/changed: \rontend/src/components/CustomCursor.jsx\, \rontend/src/components/AudioController.jsx\, \rontend/src/App.jsx\, \docs/INFO.md\
+Anything the user needs to do manually: Place the actual audio file at \rontend/public/audio/jingle-intro.mp3\.
+

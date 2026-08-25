@@ -13,7 +13,8 @@
       "Built 5 interactive dashboards with 25+ visualizations and KPI scorecards",
       "Developed key metrics including Bed Occupancy Rate, Readmission Rate, and Revenue Growth"
     ],
-    "tools": ["Tableau", "SQL", "Excel"]
+    "tools": ["Tableau", "SQL", "Excel"],
+    "github": "https://github.com/Kiyo734/Hospital-Management-Business-Intelligence-Dashboard-Suite"
   },
   {
     "title": "WhatsApp Automation System",
@@ -27,6 +28,24 @@
       "Reduced manual intervention by 90% with a 95% task success rate",
       "Designed exception handling for network and browser failures"
     ],
-    "tools": ["Python", "Selenium", "ChromeDriver"]
+    "tools": ["Python", "Selenium", "ChromeDriver"],
+    "github": "https://github.com/Kiyo734/whatsapp-automation-project"
+  },
+  {
+    "title": "AI Resume Analyzer",
+    "images": [
+      "/images/AI-Resume-Analyzer-1.png",
+      "/images/AI-Resume-Analyzer-2.png",
+      "/images/AI-Resume-Analyzer-3.png",
+      "/images/AI-Resume-Analyzer-4.png",
+      "/images/AI-Resume-Analyzer-5.png"
+    ],
+    "bullets": [
+      "Built an automated ATS Resume Audit platform allowing candidates and recruiters to upload PDF resumes, parse text content, and compare against target job descriptions",
+      "Calculated an overall alignment score using weighted algorithms, highlighting matched and missing skills with actionable suggestions",
+      "Developed a secure full-stack architecture using Java 21, Spring Boot, MySQL, and a React Vite frontend with JWT authentication"
+    ],
+    "tools": ["Java", "Spring Boot", "React", "MySQL", "JWT"],
+    "github": "https://github.com/Kiyo734/Ai-Project-Ats-resume-score-anlyser"
   }
 ]
