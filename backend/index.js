@@ -15,7 +15,21 @@ const supabase = (supabaseUrl && supabaseKey && supabaseUrl !== 'YOUR_SUPABASE_U
   ? createClient(supabaseUrl, supabaseKey) 
   : null;
 
-app.use(cors());
+const allowedOrigins = [
+  'http://localhost:5173',
+  'https://portfolio-inoyl9oya-piyush-shuklas-projects-0b02d323.vercel.app'
+];
+
+app.use(cors({
+  origin: function (origin, callback) {
+    // Allow requests with no origin (like mobile apps or curl requests)
+    if (!origin || allowedOrigins.includes(origin)) {
+      callback(null, true);
+    } else {
+      callback(new Error('Not allowed by CORS'));
+    }
+  }
+}));
 app.use(express.json());
 
 // API Route for Contact Form
