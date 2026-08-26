@@ -14,5 +14,6 @@ the last "in progress" or unstarted step, and resume from exactly there
 - [x] Step 5 — Backend + DB schema
 - [x] Step 6 — Contact form wiring
 - [x] Step 7 — Cursor + jingle
-- [ ] Step 8 — Deploy prep
+- [x] Step 8 — Add Resume Link to Footer
+- [x] Step 8b — Deploy prep
 - [ ] Step 9 — Optimization pass

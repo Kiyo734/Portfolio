@@ -381,12 +381,44 @@ a {
 
 /* Footer */
 .footer-icon-link {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   color: var(--text-secondary);
   transition: color 0.3s ease, filter 0.3s ease;
+  outline: none;
 }
-.footer-icon-link:hover {
+.footer-icon-link:hover,
+.footer-icon-link:focus-visible {
   color: var(--accent-light);
   filter: drop-shadow(0 0 8px rgba(200, 30, 30, 0.4));
+}
+
+.footer-icon-link .tooltip {
+  position: absolute;
+  bottom: calc(100% + 12px);
+  background-color: rgba(19, 19, 22, 0.95);
+  color: var(--text-primary);
+  font-size: 0.75rem;
+  padding: 0.4rem 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 4px;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(5px);
+  transition: all 0.3s ease;
+  font-family: var(--font-body);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  z-index: 10;
+}
+
+.footer-icon-link:hover .tooltip,
+.footer-icon-link:focus-visible .tooltip {
+  opacity: 1;
+  transform: translateY(0);
+  border-color: rgba(200, 30, 30, 0.3);
 }
 
 /* Mobile Responsive Adjustments */

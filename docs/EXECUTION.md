@@ -56,3 +56,20 @@ Why it was built this way (1-2 sentences): To satisfy the premium visual polish 
 Files added/changed: \rontend/src/components/CustomCursor.jsx\, \rontend/src/components/AudioController.jsx\, \rontend/src/App.jsx\, \docs/INFO.md\
 Anything the user needs to do manually: Place the actual audio file at \rontend/public/audio/jingle-intro.mp3\.
 
+
+*Refinement (2026-08-25):* Updated the jingle playback logic to loop continuously. Implemented a smart autoplay fallback that attempts to play on load, or waits for user interaction. Added a cinematic fade using requestAnimationFrame that holds at 100% volume for 4 seconds, then smoothly fades to 50% over 6 seconds during the first loop. Muting now mutes the audio directly without pausing the underlying loop.
+
+
+## [Step 8] - Add Resume Link to Footer - 2026-08-26
+What was built: Added an Overleaf Resume link to the Footer section, placing it directly between the GitHub and Email icons. Used a clean SVG leaf icon to aesthetically match the existing line-art icons and Overleaf branding. Ensure it opens in a new tab securely.
+Why it was built this way (1-2 sentences): To provide immediate access to the living document on Overleaf without bloating the layout, ensuring an elegant integration with the existing footer styling and accessibility standards.
+Files added/changed: \rontend/src/components/Footer.jsx\
+Anything the user needs to do manually: None right now.
+
+
+## [Step 8b] - Deploy prep - 2026-08-26
+What was built: Generated \rontend/vercel.json\ to instruct Vercel on SPA routing rules when deploying the Vite React app. Added \ender.yaml\ blueprint at the project root for automated backend deployment on Render. Created \DEPLOYMENT.md\ containing explicit manual setup steps for the user. Added \start\ script to \ackend/package.json\.
+Why it was built this way (1-2 sentences): To ensure seamless deployment of the monorepo architecture (Vite frontend on Vercel, Node/Express backend on Render) utilizing Infrastructure as Code where possible.
+Files added/changed: \rontend/vercel.json\, \ender.yaml\, \DEPLOYMENT.md\, \ackend/package.json\
+Anything the user needs to do manually: Follow the steps strictly documented in \DEPLOYMENT.md\ to connect their GitHub repository to Vercel and Render, injecting their Supabase environment variables into the dashboards.
+
