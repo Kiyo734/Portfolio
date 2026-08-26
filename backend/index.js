@@ -17,7 +17,7 @@ const supabase = (supabaseUrl && supabaseKey && supabaseUrl !== 'YOUR_SUPABASE_U
 
 const allowedOrigins = [
   'http://localhost:5173',
-  'https://portfolio-inoyl9oya-piyush-shuklas-projects-0b02d323.vercel.app'
+  'https://portfolio-sooty-sigma-62.vercel.app'
 ];
 
 app.use(cors({
