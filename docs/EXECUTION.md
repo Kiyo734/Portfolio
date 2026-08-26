@@ -73,3 +73,10 @@ Why it was built this way (1-2 sentences): To ensure seamless deployment of the 
 Files added/changed: \rontend/vercel.json\, \ender.yaml\, \DEPLOYMENT.md\, \ackend/package.json\
 Anything the user needs to do manually: Follow the steps strictly documented in \DEPLOYMENT.md\ to connect their GitHub repository to Vercel and Render, injecting their Supabase environment variables into the dashboards.
 
+
+## [Step 9] - Optimization pass - 2026-08-26
+What was built: Performed a comprehensive optimization and refactoring pass over the codebase. Extracted \Starfield\ and \NebulaCloud\ out of \HeroScene.jsx\ into \Starfield.jsx\ to break up a massive 250+ line file. Extracted the duplicated GitHub SVG icon used in both \Footer.jsx\ and \Projects.jsx\ into a shared \GithubIcon\ component located in \rontend/src/components/icons/index.jsx\. Appended a comprehensive 'Codebase Guide' section to \docs/FLOW.md\.
+Why it was built this way (1-2 sentences): To reduce technical debt, ensure components remain focused and strictly under 150 lines, eliminate duplication, and provide a clear entry point map for future developers.
+Files added/changed: \rontend/src/components/HeroScene.jsx\, \rontend/src/components/Starfield.jsx\, \rontend/src/components/icons/index.jsx\, \rontend/src/components/Projects.jsx\, \rontend/src/components/Footer.jsx\, \docs/FLOW.md\
+Anything the user needs to do manually: None.
+

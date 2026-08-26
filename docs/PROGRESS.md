@@ -16,4 +16,4 @@ the last "in progress" or unstarted step, and resume from exactly there
 - [x] Step 7 — Cursor + jingle
 - [x] Step 8 — Add Resume Link to Footer
 - [x] Step 8b — Deploy prep
-- [ ] Step 9 — Optimization pass
+- [x] Step 9 — Optimization pass
